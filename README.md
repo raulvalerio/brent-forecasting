@@ -14,8 +14,7 @@
 - **Method:** walk-forward evaluation, tuning only inside training windows, delayed inputs, and a look-ahead leak found and fixed (weekly series filled by interpolation).
 - **Feedback received:** simpler models and variables closer to Brent. That is the plan for v2.
 
-<img width="678" height="494" alt="image" src="https://github.com/user-attachments/assets/4b9f70cb-4e60-4b47-b5b6-fc48286cea3c" />
-
+<img width="678" height="494" alt="image" src="https://github.com/user-attachments/assets/a51c8b24-8b6e-4942-b99a-e138fb190941" />
 
 ## Question and scope
 
@@ -74,15 +73,11 @@ Out-of-sample R² versus the historical mean, relative RMSE, direction accuracy 
 
 ## Results
 
-<!-- Paste final tables here (CSV or markdown) and link figures from results/figures. Show H = 2 and H = 1 and the before/after-attack split. -->
+**For H=2**
 
-| Model | R² oos | Direction accuracy | Sharpe (whole sample) | Sharpe before / after 28 Feb 2026 |
-|---|---|---|---|---|
-| ARIMAX + ElasticNet | [ ] | [ ] | [ ] | [ ] / [ ] |
-| XGBoost | [ ] | [ ] | [ ] | [ ] / [ ] |
-| LSTM | [ ] | [ ] | [ ] | [ ] / [ ] |
-| Ensemble | [ ] | [ ] | [ ] | [ ] / [ ] |
-| Buy and hold | n/a | n/a | [ ] | [ ] / [ ] |
+![alt text](image-1.png)
+
+![alt text](image-2.png)
 
 ## Limitations
 
