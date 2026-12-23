@@ -1,0 +1,14 @@
+numpy
+pandas
+scipy
+scikit-learn
+statsmodels
+xgboost
+tensorflow
+matplotlib
+yfinance
+requests
+python-dotenv
+xlrd
+openpyxl
+# Pin exact versions after your final run: pip freeze > requirements.txt
