@@ -14,7 +14,7 @@
 - **Method:** walk-forward evaluation, tuning only inside training windows, delayed inputs, and a look-ahead leak found and fixed (weekly series filled by interpolation).
 - **Feedback received:** simpler models and variables closer to Brent. That is the plan for v2.
 
-<img width="678" height="494" alt="image" src="https://github.com/user-attachments/assets/4b9f70cb-4e60-4b47-b5b6-fc48286cea3c" >
+<img width="678" height="494" alt="image" src="https://github.com/user-attachments/assets/4b9f70cb-4e60-4b47-b5b6-fc48286cea3c">
 
 
 ## Question and scope
