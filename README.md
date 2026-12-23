@@ -79,6 +79,11 @@ Out-of-sample R² versus the historical mean, relative RMSE, direction accuracy 
 
 ![alt text](image-2.png)
 
+-  No model beat a naive benchmark on forecast accuracy (out-of-sample R² was negative for all).
+- Trading results looked impressive in some runs and negative in others. The same model's Sharpe ratio moved from below zero to above 1 depending on settings and on a handful of days around the 28 Feb 2026 shock. That is a warning about backtest fragility, not an edge.
+
+ - H = 2: ensemble Sharpe 1.39 and ARIMAX 1.47 vs 0.25 for buy-and-hold
+
 ## Limitations
 
 - Sharpe ratios over about 3 years have wide confidence intervals; the post-attack window is only about 150 to 175 trading days.
